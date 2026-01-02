@@ -1,0 +1,8 @@
+
+{
+  "name": "YouTube Smart Quizzer AI",
+  "description": "An AI-powered application that generates interactive quizzes based on YouTube video content using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
